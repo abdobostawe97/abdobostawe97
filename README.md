@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2FF&height=170&section=header&text=Abdalrhman%20Bostawe&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=PHP%20%26%20Laravel%20Developer&descAlignY=56&descSize=17" width="100%" />
+<img src="banner.svg" alt="Abdalrhman Bostawe - PHP & Laravel Developer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=PHP+%26+Laravel+developer;Web+apps%2C+dashboards+%26+APIs;Tailwind+%C2%B7+Bootstrap+%C2%B7+MySQL+%C2%B7+Linux+VPS;Building+in+public%2C+one+project+at+a+time" alt="Typing SVG" />
@@ -68,7 +68,5 @@ Most of my client work is under NDA, so the code stays private. The repositories
 <div align="center">
 
 **Let's build something.** → [3bady.rf.gd](https://3bady.rf.gd)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=100&section=footer" width="100%" />
 
 </div>
