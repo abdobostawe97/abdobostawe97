@@ -2,6 +2,8 @@
 
 <img src="banner.svg" alt="Abdalrhman Bostawe - PHP & Laravel Developer" width="100%" />
 
+<br/>
+
 <p>
   <a href="https://3bady.rf.gd"><img src="https://img.shields.io/badge/Portfolio-3bady.rf.gd-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Open to remote work" />
