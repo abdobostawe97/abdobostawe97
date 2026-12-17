@@ -2,12 +2,9 @@
 
 <img src="banner.svg" alt="Abdalrhman Bostawe - PHP & Laravel Developer" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=PHP+%26+Laravel+developer;Web+apps%2C+dashboards+%26+APIs;Tailwind+%C2%B7+Bootstrap+%C2%B7+MySQL+%C2%B7+Linux+VPS;Building+in+public%2C+one+project+at+a+time" alt="Typing SVG" />
-</a>
-
 <p>
   <a href="https://3bady.rf.gd"><img src="https://img.shields.io/badge/Portfolio-3bady.rf.gd-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Open to remote work" />
   <img src="https://komarev.com/ghpvc/?username=abdobostawe97&style=for-the-badge&color=6C63FF" alt="Profile views" />
 </p>
 
