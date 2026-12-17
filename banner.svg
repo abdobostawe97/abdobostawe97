@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abdalrhman Bostawe, PHP and Laravel Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C63FF"/>
+      <stop offset="0.55" stop-color="#5B8DEF"/>
+      <stop offset="1" stop-color="#00C2FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#dots)"/>
+  <circle cx="1030" cy="30" r="230" fill="url(#glow)"/>
+  <circle cx="120" cy="290" r="190" fill="url(#glow)"/>
+
+  <text x="78" y="196" font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="124" font-weight="700" fill="#ffffff" fill-opacity="0.12">&lt;/&gt;</text>
+  <text x="1122" y="200" font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="104" font-weight="700" fill="#ffffff" fill-opacity="0.10" text-anchor="end">{ }</text>
+
+  <text x="600" y="134" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="1">Abdalrhman Bostawe</text>
+  <text x="600" y="182" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#F2F7FF">PHP &amp; Laravel Developer</text>
+  <line x1="512" y1="208" x2="688" y2="208" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+  <text x="600" y="244" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#F2F7FF" fill-opacity="0.92">Web apps &#183; Dashboards &#183; APIs &#183; Aswan, Egypt</text>
+</svg>
